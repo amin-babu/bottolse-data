@@ -1,0 +1,47 @@
+[
+  { 
+    "id": 1, 
+    "name": "Water Bottle", 
+    "price": 10, 
+    "color": "Blue", 
+    "capacity": 500, 
+    "material": "Plastic", 
+    "isAvailable": true 
+  },
+  { 
+    "id": 2, 
+    "name": "Juice Bottle", 
+    "price": 15, 
+    "color": "Red", 
+    "capacity": 750, 
+    "material": "Glass", 
+    "isAvailable": true 
+  },
+  { 
+    "id": 3, 
+    "name": "Milk Bottle", 
+    "price": 20, 
+    "color": "White", 
+    "capacity": 1000, 
+    "material": "Glass", 
+    "isAvailable": false 
+  },
+  { 
+    "id": 4, 
+    "name": "Soda Bottle", 
+    "price": 12, 
+    "color": "Green", 
+    "capacity": 600, 
+    "material": "Plastic", 
+    "isAvailable": true 
+  },
+  { 
+    "id": 5, 
+    "name": "Energy Drink Bottle", 
+    "price": 25, 
+    "color": "Black", 
+    "capacity": 330, 
+    "material": "Aluminum", 
+    "isAvailable": true 
+  }
+]
